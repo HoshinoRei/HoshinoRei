@@ -867,7 +867,7 @@
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#41b883" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Vue - 1149 hrs 10 mins
+        Vue - 1149 hrs 8 mins
       </text>
     </g>
   
@@ -895,7 +895,7 @@
     <g transform="translate(25, 75)">
       <circle cx="5" cy="6" r="5" fill="#083fa1" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Markdown - 124 hrs 7 mins
+        Markdown - 124 hrs 9 mins
       </text>
     </g>
   
