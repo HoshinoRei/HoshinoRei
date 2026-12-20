@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="210.83100000000002"
+            width="210.7845"
             height="8"
             fill="#41b883"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="210.83100000000002"
+            x="210.7845"
             y="0"
-            width="66.21600000000001"
+            width="66.2625"
             height="8"
             fill="#858585"
           />
@@ -800,7 +800,7 @@
             y="0"
             width="0"
             height="8"
-            fill="#fff1f2"
+            fill="#858585"
           />
         
           <rect
@@ -810,7 +810,7 @@
             y="0"
             width="0"
             height="8"
-            fill="#858585"
+            fill="#fff1f2"
           />
         
           <rect
@@ -884,7 +884,7 @@
     <g transform="translate(230, 25)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        unknown - 363 hrs 17 mins
+        unknown - 363 hrs 39 mins
       </text>
     </g>
   
@@ -905,7 +905,7 @@
     <g transform="translate(25, 75)">
       <circle cx="5" cy="6" r="5" fill="#083fa1" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Markdown - 124 hrs 57 mins
+        Markdown - 125 hrs 0 mins
       </text>
     </g>
   
@@ -996,7 +996,7 @@
     <g transform="translate(230, 225)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Bash - 9 hrs 54 mins
+        Bash - 9 hrs 55 mins
       </text>
     </g>
   
@@ -1059,7 +1059,7 @@
     <g transform="translate(25, 350)">
       <circle cx="5" cy="6" r="5" fill="#012456" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        PowerShell - 2 hrs 44 mins
+        PowerShell - 2 hrs 49 mins
       </text>
     </g>
   
@@ -1318,49 +1318,49 @@
     <g transform="translate(230, 800)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        ESLint File - 0 hrs 4 mins
+        markdown - 0 hrs 4 mins
       </text>
     </g>
   
     <g transform="translate(25, 825)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        VimL - 0 hrs 4 mins
+        ESLint File - 0 hrs 4 mins
       </text>
     </g>
   
     <g transform="translate(230, 825)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        MySQL - 0 hrs 3 mins
+        VimL - 0 hrs 4 mins
       </text>
     </g>
   
     <g transform="translate(25, 850)">
+      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        MySQL - 0 hrs 3 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 850)">
       <circle cx="5" cy="6" r="5" fill="#fff1f2" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         EditorConfig - 0 hrs 3 mins
       </text>
     </g>
   
-    <g transform="translate(230, 850)">
+    <g transform="translate(25, 875)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         PATCH - 0 hrs 2 mins
       </text>
     </g>
   
-    <g transform="translate(25, 875)">
-      <circle cx="5" cy="6" r="5" fill="#858585" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        IDEA_MODULE - 0 hrs 2 mins
-      </text>
-    </g>
-  
     <g transform="translate(230, 875)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        markdown - 0 hrs 2 mins
+        IDEA_MODULE - 0 hrs 2 mins
       </text>
     </g>
   
