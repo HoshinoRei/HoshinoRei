@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="209.25"
+            width="209.20350000000002"
             height="8"
             fill="#41b883"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="209.25"
+            x="209.20350000000002"
             y="0"
-            width="68.7735"
+            width="68.913"
             height="8"
             fill="#858585"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="278.0235"
+            x="278.11650000000003"
             y="0"
-            width="40.361999999999995"
+            width="40.3155"
             height="8"
             fill="#3178c6"
           />
@@ -166,7 +166,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="318.3855"
+            x="318.432"
             y="0"
             width="22.691999999999997"
             height="8"
@@ -176,7 +176,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="341.0775"
+            x="341.124"
             y="0"
             width="22.645500000000002"
             height="8"
@@ -186,9 +186,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="363.723"
+            x="363.76950000000005"
             y="0"
-            width="22.134"
+            width="22.0875"
             height="8"
             fill="#c6538c"
           />
@@ -907,14 +907,14 @@
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#41b883" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Vue - 1161 hrs 49 mins
+        Vue - 1161 hrs 51 mins
       </text>
     </g>
   
     <g transform="translate(230, 25)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        unknown - 381 hrs 52 mins
+        unknown - 382 hrs 47 mins
       </text>
     </g>
   
@@ -1082,7 +1082,7 @@
     <g transform="translate(230, 325)">
       <circle cx="5" cy="6" r="5" fill="#012456" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        PowerShell - 3 hrs 31 mins
+        PowerShell - 3 hrs 40 mins
       </text>
     </g>
   
@@ -1362,14 +1362,14 @@
     <g transform="translate(230, 825)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        ESLint File - 0 hrs 4 mins
+        VimL - 0 hrs 4 mins
       </text>
     </g>
   
     <g transform="translate(25, 850)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        VimL - 0 hrs 4 mins
+        ESLint File - 0 hrs 4 mins
       </text>
     </g>
   
